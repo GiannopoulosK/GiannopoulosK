@@ -47,10 +47,15 @@
 **⭐ Django core: [migration autodetector fix (#21812)](https://github.com/django/django/pull/21812)**  
 Found, reported, and fixed a bug where the autodetector ordered `AlterUniqueTogether` before the `AddField` it depends on, generating migrations that fail to apply. Approved, awaiting merge.
 
-**Other contributions**
-- [drf-excel #172](https://github.com/django-commons/drf-excel/pull/172): regression test for an issue fixed incidentally by another change
-- [django-model-utils #676](https://github.com/django-commons/django-model-utils/pull/676): Greek translation
-- [django-rest-framework #10085](https://github.com/encode/django-rest-framework/pull/10085): Greek translation
+**Fixes & improvements**
+- [django-auditlog #868](https://github.com/django-commons/django-auditlog/pull/868): fix `NodeNotFoundError` when `contenttypes` migrations are disabled
+- [django-celery-results #525](https://github.com/celery/django-celery-results/pull/525): add Python 3.14 support
+- [django-celery-results #526](https://github.com/celery/django-celery-results/pull/526): show seconds for datetime fields in the admin
+- [drf-excel #172](https://github.com/django-commons/drf-excel/pull/172): regression test for UUID values (merged)
+
+**Translations:** Greek for [Django REST Framework](https://github.com/encode/django-rest-framework/pull/10085), [django-model-utils](https://github.com/django-commons/django-model-utils/pull/676), [django-celery-beat](https://github.com/celery/django-celery-beat/pull/1174) and [archinstall](https://github.com/archlinux/archinstall/pull/4888).
+
+→ [All my pull requests](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK&type=pullrequests)
 
 ### 📂 Projects
 
