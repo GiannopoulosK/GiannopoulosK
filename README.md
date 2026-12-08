@@ -44,18 +44,25 @@
 
 ### 🤝 Open source
 
-**⭐ Django core: [migration autodetector fix (#21812)](https://github.com/django/django/pull/21812)**  
-Found, reported, and fixed a bug where the autodetector ordered `AlterUniqueTogether` before the `AddField` it depends on, generating migrations that fail to apply. Approved, awaiting merge.
+**⭐ Django core**
+- **Merged:** [deterministic rename detection (#37554)](https://github.com/django/django/commit/bd4799b422c5c0afd4f084d83040604c9da0c37b): `makemigrations` asked its "did you rename this model?" questions in an order that depended on `PYTHONHASHSEED`; it now sorts removed models, so every run gives the same result.
+- **In review:** [`AlterUniqueTogether` ordering (#21812)](https://github.com/django/django/pull/21812): found, reported, and fixed a bug where the autodetector put `AlterUniqueTogether` before the `AddField` it depends on, generating migrations that fail to apply.
+- **Reported:** [#37574](https://code.djangoproject.com/ticket/37574), a release-blocker regression where management commands with `requires_settings = False` crash when the settings module's package is missing ([fix](https://github.com/django/django/compare/main...GiannopoulosK:django:ticket_37574)).
+- **Fixes in progress:**
+  - [#37551](https://code.djangoproject.com/ticket/37551) ([fix](https://github.com/django/django/compare/main...GiannopoulosK:django:ticket_37551)): a Django 6.0 regression where renaming a `db_column` field on one model generates operations for constraints on other models
+  - [#37552](https://code.djangoproject.com/ticket/37552) ([fix](https://github.com/django/django/compare/main...GiannopoulosK:django:ticket_37552)): `makemigrations` crash on constraints that have no fields
+  - [#37553](https://code.djangoproject.com/ticket/37553) ([fix](https://github.com/django/django/compare/main...GiannopoulosK:django:ticket_37553)): adding a `GeneratedField` made its migration depend on fields added to other models
+  - [#36775](https://code.djangoproject.com/ticket/36775) ([fix](https://github.com/django/django/compare/main...GiannopoulosK:django:ticket_36775)): a clear `ImproperlyConfigured` error instead of an `AttributeError` when a syndication `Feed` has no `link`; picked up from a stalled PR
+- **Reviews:** [#22350](https://github.com/django/django/pull/22350) (merged), [#22404](https://github.com/django/django/pull/22404), [#20724](https://github.com/django/django/pull/20724).
 
 **Fixes & improvements**
+- [django-components #1785](https://github.com/django-components/django-components/pull/1785): add an opt-in `Cross-Origin-Resource-Policy` setting for the component cache route
 - [django-auditlog #868](https://github.com/django-commons/django-auditlog/pull/868): fix `NodeNotFoundError` when `contenttypes` migrations are disabled
-- [django-celery-results #525](https://github.com/celery/django-celery-results/pull/525): add Python 3.14 support
+- [django-celery-results #525](https://github.com/celery/django-celery-results/pull/525): add Python 3.14 support (approved)
 - [django-celery-results #526](https://github.com/celery/django-celery-results/pull/526): show seconds for datetime fields in the admin
 - [drf-excel #172](https://github.com/django-commons/drf-excel/pull/172): regression test for UUID values (merged)
 
-**Translations:** Greek for [Django REST Framework](https://github.com/encode/django-rest-framework/pull/10085), [django-model-utils](https://github.com/django-commons/django-model-utils/pull/676), [django-celery-beat](https://github.com/celery/django-celery-beat/pull/1174) and [archinstall](https://github.com/archlinux/archinstall/pull/4888).
-
-→ [All my pull requests](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK&type=pullrequests)
+**More:** [Pull requests I've opened](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK&type=pullrequests&s=created&o=desc) · [Pull requests I've reviewed](https://github.com/search?q=is%3Apr+reviewed-by%3AGiannopoulosK+-author%3AGiannopoulosK&type=pullrequests&s=updated&o=desc)
 
 ### 📂 Projects
 
