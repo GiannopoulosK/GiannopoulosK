@@ -73,6 +73,7 @@
 | [celery-adaptive](https://github.com/GiannopoulosK/celery-adaptive) | A health-aware wrapper for Celery that watches broker health (Redis, RabbitMQ) and adapts task routing, with batching, idempotency, and Prometheus metrics. Experimental. |
 | **Zeus Scanner** (private) | A PHP malware detection microservice in Python (YARA rules, entropy analysis, threat scoring, LLMs), co-built with an engineer at a major WordPress hosting provider. It raised detection accuracy from 55% to over 95% and has run in production since 2024. |
 | **Cuddley** (private) | A mobile app for couples, with a DRF backend, a React Native (Expo) frontend and real-time messaging. In progress. |
+| [greektext](https://github.com/GiannopoulosK/greektext) | Greek text made easy to compare, search, transliterate and slugify: accent-insensitive search keys, correct capitals and final sigma, ELOT 743 transliteration, Greeklish matching and URL slugs. Pure Python, zero dependencies, fully typed. **[Docs](https://giannopoulosk.github.io/greektext/)** · PyPI release coming soon. |
 
 The MDN Labs products and the private projects above live in private repos. Happy to talk about them.
 
