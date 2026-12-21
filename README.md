@@ -91,10 +91,5 @@ The MDN Labs products and the private projects above live in private repos. Happ
 
 **Other projects**
 - [teleproj](https://github.com/spmaris/teleproj): co-developing a Rust project jumper for the shell, with 8 merged PRs: custom project names, jumping into subfolders, tab completion in bash and zsh, a `teleproj init` command, and a module refactor
-- [django-components #1785](https://github.com/django-components/django-components/pull/1785): add an opt-in `Cross-Origin-Resource-Policy` setting for the component cache route
-- [django-auditlog #868](https://github.com/django-commons/django-auditlog/pull/868): fix `NodeNotFoundError` when `contenttypes` migrations are disabled
-- [django-celery-results #525](https://github.com/celery/django-celery-results/pull/525): add Python 3.14 support (approved)
-- [django-celery-results #526](https://github.com/celery/django-celery-results/pull/526): show seconds for datetime fields in the admin
-- [drf-excel #172](https://github.com/django-commons/drf-excel/pull/172): regression test for UUID values (merged)
 
 **More:** [Pull requests I've opened](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK&type=pullrequests&s=created&o=desc) · [Pull requests I've reviewed](https://github.com/search?q=is%3Apr+reviewed-by%3AGiannopoulosK+-author%3AGiannopoulosK&type=pullrequests&s=updated&o=desc)
