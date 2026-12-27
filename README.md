@@ -93,4 +93,4 @@ The MDN Labs products and the private projects above live in private repos. Happ
 **Other projects**
 - [teleproj](https://github.com/spmaris/teleproj): co-developing a Rust project jumper for the shell, with 8 merged PRs: custom project names, jumping into subfolders, tab completion in bash and zsh, a `teleproj init` command, and a module refactor
 
-**More:** [Pull requests I've opened](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK&type=pullrequests&s=created&o=desc) · [Pull requests I've reviewed](https://github.com/search?q=is%3Apr+reviewed-by%3AGiannopoulosK+-author%3AGiannopoulosK&type=pullrequests&s=updated&o=desc)
+**More:** [Pull requests I've opened](https://github.com/search?q=is%3Apr+author%3AGiannopoulosK+-user%3AGiannopoulosK&type=pullrequests&s=created&o=desc) · [Pull requests I've reviewed](https://github.com/search?q=is%3Apr+reviewed-by%3AGiannopoulosK+-author%3AGiannopoulosK+-user%3AGiannopoulosK&type=pullrequests&s=updated&o=desc)
